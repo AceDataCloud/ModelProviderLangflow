@@ -2,6 +2,8 @@
 
 这是Ace提供的Suno集成，不是原服务官方插件。独立的Generate和Retrieve Task节点支持一次生成、同ID查询。英文版见[Suno guide](suno.md)。
 
+生成歌曲时可显式设置 `model` 为 `chirp-v6.1`，或选择 `chirp-v6.1-wild` 探索更多曲风与配器变化。
+
 ## 1. 安装并找到节点
 
 在运行 Langflow 的同一 Python 环境安装后重启：

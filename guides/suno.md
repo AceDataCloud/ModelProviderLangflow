@@ -3,6 +3,8 @@
 
 **Suno by Ace Data Cloud** lets you generate instrumental music in Langflow. This is an Ace Data Cloud integration, not a claim of endorsement by the Suno service owner. Search **suno** or **suno** in the component palette; choose **Suno Generate by Ace Data Cloud** and **Suno Retrieve Task by Ace Data Cloud**.
 
+To generate a song with V6.1, set `model` to `chirp-v6.1`. Choose `chirp-v6.1-wild` for more variation in style and instrumentation.
+
 ## 1. Install and find the nodes
 
 In Langflow's Python environment, install `lfx-acedatacloud-suno==0.1.4`, then restart the server:
