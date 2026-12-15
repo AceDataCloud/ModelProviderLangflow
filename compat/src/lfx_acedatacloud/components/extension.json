@@ -1,7 +1,7 @@
 {
   "$schema": "https://schemas.langflow.org/extension/v1.json",
   "id": "lfx-acedatacloud-legacy",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Ace Data Cloud legacy canvas nodes",
   "description": "Original ace_data_cloud node IDs for previously saved flows.",
   "lfx": {
